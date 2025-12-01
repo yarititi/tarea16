@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto-16</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Desplegable Personalizado</h1>
+        
+        <div class="dropdown" id="dropdown">
+            <div class="dropdown-header" id="dropdownHeader">
+                <span class="selected-text">Selecciona un elemento</span>
+                <span class="arrow">▼</span>
+            </div>
+            
+            <div class="dropdown-menu" id="dropdownMenu">
+                <div class="dropdown-item" data-value="1">Primer Elemento</div>
+                <div class="dropdown-item" data-value="2">Segundo Elemento</div>
+                <div class="dropdown-item" data-value="3">Tercer Elemento</div>
+                <div class="dropdown-item" data-value="4">Cuarto Elemento</div>
+                <div class="dropdown-item" data-value="5">Quinto Elemento</div>
+            </div>
+        </div>
+        
+        <div class="selected-info">
+            <p>Elemento seleccionado: <span id="selectedItem">Ninguno</span></p>
+        </div>
+        
+        <div class="states">
+            <h3>Estados del desplegable:</h3>
+            <div class="state default">
+                <strong>Por defecto:</strong> Selecciona un elemento ▼
+            </div>
+            <div class="state open">
+                <strong>Abierto:</strong> Tercer elemento ▲
+            </div>
+            <div class="state selected">
+                <strong>Seleccionado:</strong> Tercer elemento ▼
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
